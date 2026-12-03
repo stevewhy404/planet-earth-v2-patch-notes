@@ -8,6 +8,6 @@ One line, in the voice of a software changelog for Planet Earth v2.0 — a fix t
 
 ## Entry
 
-> v2.0.1: Fixed a bug where Mondays arrived before the weekend had finished loading.
+> v2.0.1: Fixed a race condition where Monday started before the weekend had finished loading.
 
 `main.py` (Python 3.13, stdlib only, deterministic, no network) writes the patch note to `/output/entry.txt`.

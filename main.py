@@ -8,7 +8,7 @@ Deterministic, stdlib only, no network.
 
 import os
 
-NOTE = "v2.0.1: Fixed a bug where Mondays arrived before the weekend had finished loading."
+NOTE = "v2.0.1: Fixed a race condition where Monday started before the weekend had finished loading."
 
 
 def main() -> None:
